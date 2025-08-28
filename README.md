@@ -1,4 +1,4 @@
-# account-ui
+# template-ui
 
 基于 Vue 3 + Vite + Element Plus 的最小可维护脚手架，用于快速对接后端 API（内置通用 API 测试页、axios 封装与开发代理）。
 
